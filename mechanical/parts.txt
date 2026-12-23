@@ -1,0 +1,16 @@
+armor.SLDPRT
+base inferior.SLDPRT
+bateria 68x36x22.SLDPRT
+Mark3.SLDASM
+Mark3_Base.SLDPRT
+Mark3_BaseSensores.SLDPRT
+Mark3_BaseSuperior.SLDPRT
+Mark3_bateria 68x36x22.SLDPRT
+Mark3_Black Spartan_Ares Mode.SLDASM
+Mark3_Llanta_D29.3_L22.5.SLDPRT
+Mark3_Tapa.SLDPRT
+motor pololu - Copy/Motor DC 3000RPM.SLDPRT
+PCB.SLDPRT
+Sensor EM3.SLDPRT
+sujetador de motores.SLDPRT
+Tornillo_M3_12mm.SLDPRT

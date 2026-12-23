@@ -1,0 +1,42 @@
+check,severity,type,description,items
+DRC,error,courtyards_overlap,Courtyards overlap,Huella F2 | Huella U3
+DRC,error,courtyards_overlap,Courtyards overlap,Huella C3 | Huella U3
+DRC,error,courtyards_overlap,Courtyards overlap,Huella D1 | Huella C1
+connectivity,error,unconnected_items,Missing connection between items,Pad PTH 8 [GND] de U3 | Pad PTH 9 [GND] de U3
+connectivity,error,unconnected_items,Missing connection between items,"Pista [GND] en (F.Cu), longitud 0.7071 mm | Pad PTH 8 [GND] de U3"
+connectivity,error,unconnected_items,Missing connection between items,"Pad PTH 4 [GND] de U2 | Pista [GND] en (F.Cu), longitud 3.2244 mm"
+connectivity,error,unconnected_items,Missing connection between items,"Pad PTH 2 [GND] de U2 | Pista [GND] en (F.Cu), longitud 3.3658 mm"
+connectivity,error,unconnected_items,Missing connection between items,"Pad PTH 1 [7.4V] de U2 | Pista [7.4V] en (F.Cu), longitud 6.1801 mm"
+parity,warning,net_conflict,La red del pad (VCC) no coincide con la red indicada por el esquema (5v),Pad 1 [VCC] de C3 en F.Cu
+parity,warning,net_conflict,La red del pad (VCC) no coincide con la red indicada por el esquema (5v),Pad 1 [VCC] de C4 en F.Cu
+parity,warning,footprint_symbol_mismatch,El valor (D1) no coincide con el valor del símbolo (SMBJ7.5A ),Huella D1
+parity,warning,net_conflict,La red del pad (Net-(U1-3V3)) no coincide con la red indicada por el esquema (3.3V),Pad 2 [Net-(U1-3V3)] de R3 en F.Cu
+parity,warning,net_conflict,La red del pad (Net-(U1-3V3)) no coincide con la red indicada por el esquema (3.3V),Pad PTH 3.3 [Net-(U1-3V3)] de U1
+parity,warning,net_conflict,La red del pad (VCC) no coincide con la red indicada por el esquema (5v),Pad PTH 5V [VCC] de U1
+parity,warning,net_conflict,La red del pad (STBY) no coincide con la red indicada por el esquema (unconnected-(U1-GPIO8-Pad8)),Pad PTH 8 [STBY] de U1
+parity,warning,net_conflict,La red del pad (Net-(U1-3V3)) no coincide con la red indicada por el esquema (5v),Pad PTH 3 [Net-(U1-3V3)] de U2
+parity,warning,net_conflict,La red del pad (Net-(U1-3V3)) no coincide con la red indicada por el esquema (5v),Pad PTH 3 [Net-(U1-3V3)] de U2
+parity,warning,net_conflict,La red del pad (VCC) no coincide con la red indicada por el esquema (5v),Pad PTH 2 [VCC] de U3
+parity,warning,net_conflict,La red del pad (STBY) no coincide con la red indicada por el esquema (3.3V),Pad PTH 13 [STBY] de U3
+parity,warning,missing_footprint,Huella faltante U4 (~),
+parity,warning,missing_footprint,Huella faltante U5 (~),
+parity,warning,missing_footprint,Huella faltante U6 (~),
+parity,warning,missing_footprint,Huella faltante U7 (~),
+parity,warning,missing_footprint,Huella faltante U8 (~),
+parity,warning,missing_footprint,Huella faltante U9 (~),
+ERC,error,pin_not_connected,Pin not connected,"Symbol U1 Pin 0 [GPIO0, Bidirectional, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U1 Pin 1 [GPIO1, Bidirectional, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U1 Pin 2 [GPIO2, Bidirectional, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U1 Pin 3 [GPIO3, Bidirectional, Line]"
+ERC,error,power_pin_not_driven,Input Power pin not driven by any Output Power pins,"Symbol U3 Pin 1 [VM, Power input, Line]"
+ERC,error,power_pin_not_driven,Input Power pin not driven by any Output Power pins,"Symbol U1 Pin 5V [5V, Power input, Line]"
+ERC,error,power_pin_not_driven,Input Power pin not driven by any Output Power pins,"Symbol U1 Pin 3.3 [3V3, Power input, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U1 Pin 8 [GPIO8, Bidirectional, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U1 Pin 21 [GPIO21, Bidirectional, Line]"
+ERC,error,power_pin_not_driven,Input Power pin not driven by any Output Power pins,"Symbol #PWR01 Pin 1 [Power input, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U4 Pin 2 [OUT, Output, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U5 Pin 2 [OUT, Output, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U6 Pin 2 [OUT, Output, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U7 Pin 2 [OUT, Output, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U8 Pin 2 [OUT, Output, Line]"
+ERC,error,pin_not_connected,Pin not connected,"Symbol U9 Pin 2 [OUT, Output, Line]"
